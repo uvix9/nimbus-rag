@@ -1,0 +1,6 @@
+Run these after your first successful sync.
+1. EDIT: replace Policies/Refund_Policy.pdf with sync_changes/Refund_Policy.pdf
+   (use Drive's 'Manage versions' so the file ID stays the same).
+2. RENAME: rename SOPs/IT_Security_SOP.txt to SOP-SEC-014.txt
+3. DELETE: move HR/Leave_Policy to Drive trash.
+4. Call POST /sync-drive again, then repeat your test questions.

@@ -1,0 +1,8 @@
+SOP-SEC-014: Laptop loss and security incidents
+Version 3.1
+
+1. Report a lost or stolen laptop to the IT helpdesk within 2 hours.
+2. IT locks the account and wipes the device remotely.
+3. Passwords must be at least 14 characters. MFA is mandatory.
+4. File a police report within 24 hours for theft.
+5. Incident severity 1 is escalated to the CISO immediately.
